@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../CommonCSS.css" />
+    <link rel="stylesheet" href="DailyWorkUpdate.css" />
+  </head>
+  <body>
+    <div>
+      <div class="admin-nav">
+        <a href="home.html" class="admin-nav-btn active">Home</a>
+        <a href="AssignedProject.html" class="admin-nav-btn"
+          >Assigned Projects</a
+        >
+        <a href="DailyWorkUpdate.html" class="admin-nav-btn"
+          >Daily Work Updated</a
+        >
+        <a href="LaboutManagement.html" class="admin-nav-btn">Labour Management</a>
+        <a href="material.html" class="admin-nav-btn">Material Request</a>
+        <a href="issues.html" class="admin-nav-btn">Issue Reporting</a>
+        <a href="profile.html" class="admin-nav-btn">Profile / Setting</a>
+      </div>
+    </div>
+
+    <div class="assigned-project-header">
+      <p class="sub-heading">Daily Work Update</p>
+      <div class="search-input-div">
+        <input
+          id="search-input"
+          placeholder="Search Updates...."
+          class="search-input"
+        />
+        <button onclick="searchFiltering()" class="search-btn">Search</button>
+        <button class="add-work-btn">+Add Daily Work Update</button>
+      </div>
+    </div>
+
+    <div class="work-update-card-parent-container">
+      <div
+        id="work-update-card-sub-container"
+        class="work-update-card-sub-container"
+      ></div>
+    </div>
+
+    <!-- add work update form -->
+    <div class="add-daily-work-form-parent-div">
+      <div class="add-daily-work-sub-div">
+        <div class="add-form-header">
+          <p class="header-label">+ Add Daily Work Update</p>
+          <button class="close-btn">Close</button>
+        </div>
+
+        <div>
+          <div class="date-projectName-parent-div">
+            <div>
+              <p class="common-label">Date</p>
+              <input class="common-input" type="date" />
+            </div>
+
+            <div>
+              <p class="common-label">Project</p>
+              <select class="common-input" id="project-list">
+                <option>Select Role</option>
+                <option></option>
+              </select>
+            </div>
+          </div>
+
+          <div class="work-completed-today-div">
+            <p class="common-label">Work Competed Today</p>
+            <textarea style="height: 70px" class="common-input"> </textarea>
+          </div>
+
+          <div class="material-manpower-parent-div">
+            <div>
+              <p class="common-label">Material Used</p>
+              <input
+                placeholder="cement bag, steel, bricks and stones, etc...."
+                class="common-input"
+              />
+            </div>
+            <div>
+              <p class="common-label">Manpower Deployed</p>
+              <input placeholder="5 workers" class="common-input" />
+            </div>
+          </div>
+
+          <div class="work-pending-div">
+            <p class="common-label">Work Pending</p>
+            <textarea style="height: 70px" class="common-input"> </textarea>
+          </div>
+          <div class="add-btn-div">
+            <button class="add-work-btn">Add Work Update</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../CommonJS.js"></script>
+    <script src="DailyWorkUpdate.js"></script>
+  </body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="SignUp.css" />
+    <link rel="stylesheet" href="CommonCSS.css" />
+  </head>
+  <body>
+    <div class="main-parent-div">
+      <div class="sub-parent-div">
+        <div class="signup-parent-div">
+          <p class="header-txt">Create your Account</p>
+          <p class="sub-heading-txt">Welcome! Please enter your Details</p>
+        </div>
+
+        <div class="fields-parent-div">
+          <div>
+            <p class="common-label">Full Name</p>
+            <input id="user-name" placeholder="Anurag Vishwakarma" class="common-input" />
+          </div>
+
+          <div class="phone-div">
+            <p class="common-label">Phone Number</p>
+            <input id="phone_number" placeholder="+91" class="common-input" />
+          </div>
+
+          <div class="email-div">
+            <p class="common-label">Email</p>
+            <input id="email" placeholder="anurag@gmail.com" class="common-input" />
+          </div>
+          <div>
+            <p class="common-label">Role</p>
+            <select id="user-role" class="common-input">
+              <option>Select Role</option>
+              <option>Project Manager</option>
+              <option>Client</option>
+              <option>Admin</option>
+              <option>Site Engineer</option>
+              <option>Worker / Contractor</option>
+            </select>
+          </div>
+
+          <div class="password-parent-div">
+            <div>
+              <p class="common-label">Password</p>
+              <input id="password" placeholder="******" class="common-input" />
+            </div>
+
+            <div>
+              <p class="common-label">Confirm Password</p>
+              <input id="confirm-password" placeholder="******" class="common-input" />
+            </div>
+          </div>
+        </div>
+
+        <div class="create-account-btn-div">
+          <button class="signup-btn common-action-btn">Create Account</button>
+        </div>
+
+        <div class="login-direction-div">
+          <p class="login-heading-txt">Already have an account?</p>
+          <button class="login-btn">Login</button>
+        </div>
+      </div>
+    </div>
+    <script src="CommonJS.js"></script>
+    <script type="module" src="SignUp.js"></script>
+  </body>
+</html>

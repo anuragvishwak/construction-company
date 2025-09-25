@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../CommonCSS.css" />
+    <link rel="stylesheet" href="WorkManagement.css" />
+  </head>
+  <body>
+    <div>
+      <div class="admin-nav">
+        <button class="admin-nav-btn active">Home</button>
+        <button class="admin-nav-btn">Worker Management</button>
+        <button class="admin-nav-btn">Worker Deployment</button>
+        <button class="admin-nav-btn">Labour Management</button>
+        <button class="admin-nav-btn">Attendance & Payroll Support</button>
+        <button class="admin-nav-btn">Request Management</button>
+        <button class="admin-nav-btn">Compliance & Safety</button>
+        <button class="admin-nav-btn">Profile / Setting</button>
+      </div>
+    </div>
+
+    <div class="assigned-project-header">
+      <p class="sub-heading">Workers Managment</p>
+      <div class="additional-alignment-changes search-input-div">
+        <input
+          id="search-input"
+          placeholder="Search Workers...."
+          class="search-input"
+        />
+        <button onclick="searchFiltering()" class="search-btn">Search</button>
+        <button class="common-action-btn">+ Add Worker</button>
+      </div>
+    </div>
+
+    <div class="add-worker-form">
+      <div class="form-content-div">
+        <div style="margin-bottom: 18px" class="form-header">
+          <p>+ Add Project</p>
+          <button class="close-btn">Close</button>
+        </div>
+
+        <div>
+          <p class="sub-header">Basic Information</p>
+
+          <div class="parent-div">
+            <div>
+              <p class="common-label">Worker Name</p>
+              <input
+                id="worker-name"
+                class="common-input"
+                placeholder="John Abraham"
+              />
+            </div>
+
+            <div>
+              <p class="common-label">Worker ID</p>
+              <input
+                id="worker-id"
+                class="common-input"
+                placeholder="WRK-234"
+              />
+            </div>
+
+            <div>
+              <p class="common-label">Date of Birth</p>
+              <input id="date-of-birth" class="common-input" type="date" />
+            </div>
+
+            <div>
+              <p class="common-label">Age</p>
+              <input id="age" class="common-input" placeholder="45 Years" />
+            </div>
+
+            <div>
+              <p class="common-label">Gender</p>
+              <select id="gender" class="common-input" placeholder="45 Years">
+                <option>Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+              </select>
+            </div>
+
+            <div>
+              <p class="common-label">Contact No</p>
+              <input
+                id="contact-no"
+                class="common-input"
+                placeholder="+91 85663435"
+              />
+            </div>
+          </div>
+
+          <div class="address-input">
+            <p class="common-label">Address</p>
+            <textarea
+              id="address"
+              style="height: 80px; width: 100%"
+              placeholder="Mumbai, Maharastra, India - 400070"
+              class="common-input"
+            ></textarea>
+          </div>
+        </div>
+
+        <div style="margin-top: 15px; margin-bottom: 15px">
+          <p class="sub-header">Work & Skills</p>
+          <div class="parent-div">
+            <div>
+              <p class="common-label">Skill</p>
+              <select id="skill" class="common-input" placeholder="45 Years">
+                <option>Select Skill</option>
+                <option>Mason</option>
+                <option>Carpenter</option>
+                <option>Electrician</option>
+                <option>Painter</option>
+                <option>Welder</option>
+                <option>Helper</option>
+                <option>Plumber</option>
+              </select>
+            </div>
+
+            <div>
+              <p class="common-label">Skill Level</p>
+              <select
+                id="skill-level"
+                class="common-input"
+                placeholder="45 Years"
+              >
+                <option>Select Skill Level</option>
+                <option>Skilled</option>
+                <option>Semi Skilled</option>
+                <option>Unskilled</option>
+              </select>
+            </div>
+
+            <div>
+              <p class="common-label">Primary Work Trade</p>
+              <input
+                id="primary-work-trade"
+                class="common-input"
+                placeholder="Brickwork"
+              />
+            </div>
+
+            <div>
+              <p class="common-label">Work Experience</p>
+              <input
+                id="work-experience"
+                class="common-input"
+                placeholder="5 years"
+              />
+            </div>
+
+            <div>
+              <p class="common-label">Daily Wage</p>
+              <input
+                id="daily-wage"
+                class="common-input"
+                placeholder="1000/-"
+              />
+            </div>
+
+            <div>
+              <p class="common-label">Shift Preference</p>
+              <select
+                id="shift-preference"
+                class="common-input"
+                placeholder="45 Years"
+              >
+                <option>Select Shift Preference</option>
+                <option>Day</option>
+                <option>Night</option>
+                <option>Both</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <p class="sub-header">Contractor & Project Mapping</p>
+          <div class="parent-div">
+            <div>
+              <p class="common-label">Belong to Contractor</p>
+              <input
+                id="contractor-name"
+                class="common-input"
+                placeholder="Sabrina Carpenter"
+              />
+            </div>
+
+            <div>
+              <p class="common-label">Current Deployment</p>
+              <select
+                id="current-deployment"
+                class="common-input"
+                placeholder="45 Years"
+              >
+                <option>Select Projects</option>
+                <option>Project 1</option>
+                <option>Project 2</option>
+                <option>Project 3</option>
+              </select>
+            </div>
+
+            <div>
+              <p class="common-label">Deployment Status</p>
+              <select
+                id="deployment-status"
+                class="common-input"
+                placeholder="45 Years"
+              >
+                <option>Select Deployment Status</option>
+                <option>Project 1</option>
+                <option>Project 2</option>
+                <option>Project 3</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 15px; margin-bottom: 15px">
+          <p class="sub-header">Identification & Compliance</p>
+
+          <div class="parent-div">
+            <div>
+              <p class="common-label">Government Id Type</p>
+              <select
+                id="government-id-type"
+                class="common-input"
+                placeholder="45 Years"
+              >
+                <option>Select Preferred Id</option>
+                <option>Adhaar</option>
+                <option>PAN</option>
+                <option>Voter ID</option>
+                <option>Passport</option>
+              </select>
+            </div>
+
+            <div>
+              <p class="common-label">Government ID Number</p>
+              <input
+                id="government-id-number"
+                class="common-input"
+                placeholder="6484 3465 4868"
+              />
+            </div>
+
+            <div>
+              <p class="common-label">Insurance Status</p>
+              <select
+                id="insurance-status"
+                class="common-input"
+                placeholder="45 Years"
+              >
+                <option>Select Insurance Status</option>
+                <option>Active</option>
+                <option>In Active</option>
+              </select>
+            </div>
+
+            <div>
+              <p class="common-label">Medical Fitness Certificate</p>
+              <select
+                id="medical-fitness-certificate"
+                class="common-input"
+                placeholder="45 Years"
+              >
+                <option>Medical Fitness Certificate</option>
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <p class="sub-header">Other Details</p>
+          <div class="parent-div">
+            <div>
+              <p class="common-label">Emergency Contact Person</p>
+              <input
+                id="emergency-contact-person"
+                class="common-input"
+                placeholder="Harry Potter"
+              />
+            </div>
+            <div>
+              <p class="common-label">Emergency Contact Number</p>
+              <input
+                id="emergency-contact-number"
+                class="common-input"
+                placeholder="+91 6484346548"
+              />
+            </div>
+            <div>
+              <p class="common-label">Bank Account Number / UPI ID</p>
+              <input
+                id="bank-upi"
+                class="common-input"
+                placeholder="Harry Potter"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="add-worker-btn-parent-div">
+          <button onclick="DisplayingValues()" class="add-worker-btn">
+            + Add Worker
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="data-display-parent-div">
+      <div id="data-display-div" class="data-display-div"></div>
+    </div>
+
+    <script src="../CommonJS.js"></script>
+    <script type="module" src="../FirebaseConfig.js"></script>
+    <script type="module" src="./WorkManagement.js"></script>
+  </body>
+</html>

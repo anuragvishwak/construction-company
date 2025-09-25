@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../CommonCSS.css" />
+    <link rel="stylesheet" href="LaboutManagement.css" />
+  </head>
+  <body>
+    <div>
+      <div class="admin-nav">
+        <a href="home.html" class="admin-nav-btn active">Home</a>
+        <a href="AssignedProject.html" class="admin-nav-btn"
+          >Assigned Projects</a
+        >
+        <a href="DailyWorkUpdate.html" class="admin-nav-btn"
+          >Daily Work Updated</a
+        >
+        <a href="LaboutManagement.html" class="admin-nav-btn"
+          >Labour Management</a
+        >
+        <a href="material.html" class="admin-nav-btn">Material Request</a>
+        <a href="issues.html" class="admin-nav-btn">Issue Reporting</a>
+        <a href="profile.html" class="admin-nav-btn">Profile / Setting</a>
+      </div>
+    </div>
+
+    <div class="labour-management-parent-div">
+      <div class="side-navbar-parent-container">
+        <div>
+          <button class="navbar-btn active-tab" data-target="view-deployed">View Deployed Labour</button>
+          <button class="attendance-div navbar-btn" data-target="attendance">
+            Attendance & Daily Worker
+          </button>
+          <button class="navbar-btn" data-target="request-labour">Request More Labour</button>
+        </div>
+      </div>
+
+      <div class="labour-content-div">
+        <div id="view-deployed">Deployed labour content here</div>
+        <div id="attendance" style="display: none">
+          Attendance & Daily Worker content here
+        </div>
+        <div id="request-labour" style="display: none">
+          Request More Labour content here
+        </div>
+      </div>
+    </div>
+    <script src="../CommonJS.js"></script>
+    <script src="LabourManagement.js"></script>
+
+  </body>
+</html>

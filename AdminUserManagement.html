@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="CommonCSS.css" />
+    <link rel="stylesheet" href="AdminUserManagement.css" />
+  </head>
+  <body>
+    <div>
+      <div class="admin-nav">
+        <button class="admin-nav-btn active">Home</button>
+        <button class="admin-nav-btn">Project Overview</button>
+        <button class="admin-nav-btn">Project Management</button>
+        <button class="admin-nav-btn">Reports / Analysis</button>
+        <button class="admin-nav-btn">User Management</button>
+        <button class="admin-nav-btn">Profile / Setting</button>
+      </div>
+    </div>
+
+    <div class="project-management-header">
+      <p class="sub-heading">User Management</p>
+      <div class="search-input-div">
+        <input id="search-input" placeholder="Search Users...." class="search-input" />
+        <button onclick="searchFiltering()" class="search-btn">Search</button>
+      </div>
+    </div>
+
+    <div class="main-parent-div">
+      <div id="main-parent-content" class="main-parent-content"></div>
+    </div>
+
+    <script src="CommonJS.js"></script>
+    <script src="AdminUserManagement.js"></script>
+  </body>
+</html>
+
+

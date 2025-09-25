@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="CommonCSS.css" />
+    <link rel="stylesheet" href="AdminProjectManagement.css" />
+  </head>
+  <body>
+    <div>
+      <div class="admin-nav">
+        <button class="admin-nav-btn active">Home</button>
+        <button class="admin-nav-btn">Project Overview</button>
+        <button class="admin-nav-btn">Project Management</button>
+        <a href="AdminProjectManagement.html">
+          <button class="admin-nav-btn">Project Management</button>
+        </a>
+        <button class="admin-nav-btn">Reports / Analysis</button>
+        <button class="admin-nav-btn">User Management</button>
+        <button class="admin-nav-btn">Profile / Setting</button>
+      </div>
+
+      <div>
+        <div class="project-management-header">
+          <p class="sub-heading">Project Management</p>
+          <div>
+            <button class="common-action-btn">+ Add Project</button>
+          </div>
+        </div>
+
+        <div class="parent-rendering-div">
+          <div id="project-card-display" class="project-card-display"></div>
+        </div>
+
+        <!-- form popup -->
+        <div class="add-project-form">
+          <div class="form-content-div">
+            <div class="form-header">
+              <p>+ Add Project</p>
+              <button class="close-btn">Close</button>
+            </div>
+
+            <div class="form-body">
+              <div class="basic-info-div">
+                <p class="sub-header">Basic Project Information</p>
+                <div class="form-grid">
+                  <div>
+                    <p class="common-label">Project Name</p>
+                    <input
+                      id="project-name"
+                      class="common-input"
+                      placeholder="Project Name"
+                    />
+                  </div>
+
+                  <div>
+                    <p class="common-label">Project Code / ID</p>
+                    <input
+                      id="project-id"
+                      class="common-input"
+                      placeholder="AD343"
+                    />
+                  </div>
+
+                  <div>
+                    <p class="common-label">Client / Organization</p>
+                    <input
+                      id="client-organization"
+                      class="common-input"
+                      placeholder="Indian Government"
+                    />
+                  </div>
+
+                  <div>
+                    <p class="common-label">Project Type</p>
+                    <select id="project-type" class="common-input">
+                      <option>Select Type</option>
+                      <option>Residential</option>
+                      <option>Industrial</option>
+                      <option>Commercial</option>
+                      <option>Infrastructure</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="common-label">Location / Address</p>
+                  <textarea
+                    id="project-location"
+                    style="height: 80px"
+                    class="common-input"
+                    placeholder="Indian Government"
+                  >
+                  </textarea>
+                </div>
+
+                <div class="project-desc-div">
+                  <p class="common-label">Project Description</p>
+                  <textarea
+                    id="project-description"
+                    style="height: 100px"
+                    class="common-input"
+                    placeholder="Write a brief  of the project...."
+                  >
+                  </textarea>
+                </div>
+              </div>
+
+              <div class="timeline-financial-parent-div">
+                <div class="timeline-div">
+                  <p class="sub-header">Timeline</p>
+                  <div class="timeline-div-grid">
+                    <div>
+                      <p class="common-label">Start Date</p>
+                      <input id="start-date" type="date" class="common-input" />
+                    </div>
+
+                    <div>
+                      <p class="common-label">Expected End Date</p>
+                      <input id="end-date" type="date" class="common-input" />
+                    </div>
+                    <div>
+                      <p class="common-label">Duration</p>
+                      <input
+                        id="project-duration"
+                        class="common-input"
+                        placeholder="3-4 months"
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="financial-details-div">
+                  <p class="sub-header">Financial Details</p>
+
+                  <div>
+                    <div class="estimated-budget-div">
+                      <p class="common-label">Estimated Budget / Cost</p>
+                      <input
+                        id="estimated-budget"
+                        class="common-input"
+                        placeholder="INR 50,00,000"
+                      />
+                    </div>
+
+                    <div>
+                      <p class="common-label">Payments Terms and Condition</p>
+                      <textarea
+                        id="payment-terms-conditions"
+                        style="height: 80px"
+                        class="common-input"
+                        placeholder="Payment should be done on time."
+                      >
+                      </textarea>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="team-assignment-div">
+              <p class="sub-header">Project Team Assignment</p>
+              <div class="team-assignment-grid">
+                <div>
+                  <p class="common-label">Project Manager</p>
+                  <select id="project-manager" class="common-input">
+                    <option>Select Project Manager</option>
+                    <option>Project Manager 1</option>
+                    <option>Project Manager 2</option>
+                    <option>Project Manager 3</option>
+                    <option>Project Manager 4</option>
+                  </select>
+                </div>
+
+                <div>
+                  <p class="common-label">Site Engineer</p>
+                  <select id="site-engineer" class="common-input">
+                    <option>Select Site Engineer</option>
+                    <option>Site Engineer 1</option>
+                    <option>Site Engineer 2</option>
+                    <option>Site Engineer 3</option>
+                    <option>Site Engineer 4</option>
+                  </select>
+                </div>
+
+                <div>
+                  <p class="common-label">Contractor</p>
+                  <select id="contractor" class="common-input">
+                    <option>Select Contractor</option>
+                    <option>Contractor 1</option>
+                    <option>Contractor 2</option>
+                    <option>Contractor 3</option>
+                    <option>Contractor 4</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="additional-details-div">
+              <p class="sub-header">Additional Details</p>
+
+              <div>
+                <div class="priority-level-div">
+                  <p class="common-label">Priority Level</p>
+                  <select id="priority-level" class="common-input">
+                    <option>Select Priority Level</option>
+                    <option>High</option>
+                    <option>Medium</option>
+                    <option>Low</option>
+                  </select>
+                </div>
+
+                <div>
+                  <p class="common-label">Notes / Special Instructions</p>
+                  <textarea
+                    id="notes-special-instruction"
+                    style="height: 60px"
+                    class="common-input"
+                    placeholder="Payment should be done on time."
+                  >
+                  </textarea>
+                </div>
+              </div>
+            </div>
+
+            <div class="add-btn-div">
+              <button onclick="createProject()" class="add-project-btn">
+                Add Project
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form ends here -->
+      </div>
+    </div>
+
+    <script src="CommonJS.js"></script>
+    <script type="module" src="AdminProjectManagement.js"></script>
+    <script type="module" src="/FirebaseConfig.js"></script>
+  </body>
+</html>

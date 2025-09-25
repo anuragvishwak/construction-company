@@ -1,0 +1,36 @@
+.labour-management-parent-div {
+  margin-top: 40px;
+  display: flex;
+  gap: 30px;
+}
+
+.side-navbar-parent-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 200px;
+  padding: 20px;
+  background-color: white;
+  height: 654px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.25);
+  border-right: 1px solid #ccc;
+}
+
+.navbar-btn {
+  background: none;
+  border: none;
+  text-align: start;
+}
+
+.attendance-div{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.active-tab {
+  font-weight: bold;
+  background-color: #f7931e;
+  color: white;
+  padding: 8px;
+  width: 100%;
+  border-radius: 3px;
+}

@@ -1,0 +1,79 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #1a2e40;
+}
+
+.login-sub-parent-div {
+  background-color: white;
+  padding: 20px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0px 20px 25px rgba(0, 0, 0, 0.3),
+    0px 10px 15px rgba(0, 0, 0, 0.25), 0px 20px 25px rgba(0, 0, 0, 0.2),
+    0px 20px 25px rgba(0, 0, 0, 0.15);
+}
+
+.main-login-parent-div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+
+.email-div {
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+.login-btn {
+  color: #1a2e40;
+  font-weight: bold;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+.login-direction-div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.login-heading-txt {
+  text-align: center;
+  font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #9f9f9f;
+}
+
+.remember-me-div {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.forgot-password-btn {
+  background: none;
+  border: none;
+  color: #1a2e40;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.login-options-div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.create-account-btn-div {
+  margin-top: 25px;
+}

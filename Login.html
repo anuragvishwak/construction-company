@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="CommonCSS.css" />
+    <link rel="stylesheet" href="Login.css" />
+
+  </head>
+  <body>
+    <div class="main-login-parent-div">
+      <div class="login-sub-parent-div">
+        <div class="login-heading-div">
+          <p class="header-txt">Welcome back</p>
+          <p class="sub-heading-txt">
+            Welcome back! Please enter your details.
+          </p>
+        </div>
+
+        <div class="login-fields-div">
+          <div class="email-div">
+            <p class="common-label">Email</p>
+            <input
+              id="email"
+              placeholder="anurag@gmail.com"
+              class="common-input"
+            />
+          </div>
+          <div class="password-div">
+            <p class="common-label">Password</p>
+            <input id="password" placeholder="******" class="common-input" />
+          </div>
+
+          <div class="login-options-div">
+            <div class="remember-me-div">
+              <input type="checkbox" />
+              <span class="remember-me-txt">Remember me</span>
+            </div>
+
+            <button class="forgot-password-btn">Forgot Password?</button>
+          </div>
+
+          <div class="create-account-btn-div">
+            <button class="common-action-btn">Sign In</button>
+          </div>
+
+          <div class="login-direction-div">
+            <p class="login-heading-txt">Don't have an account?</p>
+            <button class="login-btn">SignUp</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="Login.js"></script>
+  </body>
+</html>
